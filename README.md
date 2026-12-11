@@ -76,6 +76,11 @@ Top row: inside focus (`dz < 0`, sharper ring outer edge, deeper hole). Bottom r
 ├── Dataset Card — Toy Defocused-Star Set (benchmark v0).md       # Formal dataset card for Benchmark v0
 ├── docs/
 │   └── STUDENT_WEEK1_GUIDE.md                                    # 7-day student self-study guide (Week 1 → Week 2)
+├── notebooks/                                                    # One self-contained student notebook per gate (Spanish)
+│   ├── README.md                                                 # Order, requirements and run times
+│   ├── hito1_signo_visible.ipynb                                 # Gate 1: is the sign visible?
+│   ├── hito2_baseline_hfr.ipynb                                  # Gate 2: own HFR baseline per |dz| bin
+│   └── hito3_cnn_vs_hfr.ipynb                                    # Gate 3: CNN against HFR on |dz|
 ├── image/
 │   └── Single-ImageTelescopeAutofocus—ProblemStatement&Plan/
 │       └── 1794995707971.png                                     # 6-week gated roadmap diagram
@@ -101,6 +106,7 @@ Top row: inside focus (`dz < 0`, sharper ring outer edge, deeper hole). Bottom r
 **Core Documents:**
 
 - [Student Self-Study Guide (Week 1 → Week 2)](docs/STUDENT_WEEK1_GUIDE.md)
+- [Gate notebooks (gates 1–3, in Spanish)](notebooks/README.md)
 - [Problem Statement &amp; Plan (Markdown)](<Single-Image%20Telescope%20Autofocus%20—%20Problem%20Statement%20&%20Plan.md>) · [PDF](<Single-Image%20Telescope%20Autofocus%20—%20Problem%20Statement%20&%20Plan.pdf>) · [DOCX](<Single-Image%20Telescope%20Autofocus%20—%20Problem%20Statement%20&%20Plan.docx>)
 - [Dataset Card — Toy Defocused-Star Set (benchmark v0)](<Dataset%20Card%20—%20Toy%20Defocused-Star%20Set%20%28benchmark%20v0%29.md>)
 - [Workflow Procedure &amp; Prompt Catalog](WORKFLOW_PROCEDURE.md)
